@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "12", "description": "Bọc đáp án trong cặp dấu $ LaTeX (Đáp số: $12$) khiến weak_verifier bắt được số 12 nhưng C1 từ chối.", "text": "Tính 7 + 5 = 12.\nĐáp số: $12$", "truncated": false}, "source": "own"}

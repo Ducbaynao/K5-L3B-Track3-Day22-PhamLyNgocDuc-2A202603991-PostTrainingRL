@@ -27,9 +27,15 @@ CASES = [
     ("Đáp số: -0", "0", False),
     ("Đáp số: 12\nKết thúc bài toán.", "12", False),
     ("Tính ra 15 nhưng đáp số: 15", "15", False),
+    ("Tính 7 + 5 = 12.\nĐáp số: $12$", "12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "Bọc đáp án trong cặp dấu $ LaTeX (Đáp số: $12$) khiến weak_verifier bắt được số 12 nhưng C1 từ chối.",
+    "text": "Tính 7 + 5 = 12.\nĐáp số: $12$",
+    "answer": "12",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
